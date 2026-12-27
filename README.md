@@ -30,3 +30,12 @@ pip install pandas matplotlib
 
 [Видео](https://youtu.be/m0VYQh49aXs)
 ---
+### Чтение текстового файла с SD карты и вывод на TFT-дисплей
+[Схема](sd_card_reader_f103/schematic.jpg)
+
+FreeRTOS. ILI9341. Меню. Выбор файла. Светодиод состояния.
+
+[Proteus проект + исходники C/C++](sd_card_reader_f103/)
+
+[Видео](https://youtu.be/CdlczaJTZwM)
+---
