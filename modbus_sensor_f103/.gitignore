@@ -1,0 +1,30 @@
+# Артефакты сборки Make / GCC
+build/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.sym
+*.lss
+
+# Файлы симуляции и бэкапы Proteus
+*.pdsbak
+*.pdsprj.workspace
+Last Loaded *.pdsprj
+*.dbk
+*.sdf
+
+# Кэш редакторов и IDE (VS Code, CLion, Vim и др.)
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Системные файлы ОС
+.DS_Store
+Thumbs.db
+
